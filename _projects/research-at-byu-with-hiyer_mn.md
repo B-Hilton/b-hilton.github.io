@@ -60,13 +60,13 @@ HIYER (High Impact BYU Experiential Research) нь инженерийн суда
 
 ## Research poster
 
-HIYER улирлын төгсгөлийн илтгэлд зориулсан постероо боловсруулж байна.
+Энэхүү постерт SiC/SiC нийлмэл бүрээсний дулааны чиглэлээс хамаарах хариу болон судалгааны тухайн үеийн үр дүнг нэгтгэн харуулсан.
 
 <div class="row justify-content-sm-center">
     <div class="col-sm-8 mt-3 mt-md-0">
         {% include figure.liquid path="assets/img/past_projects/hiyer_poster_draft.webp" title="HIYER судалгааны постерын одоогийн урьдчилсан төсөл" class="img-fluid rounded z-depth-1" %}
         <div class="caption">
-            Одоогийн урьдчилсан постерын төсөл; үр дүн болон дүрслэлүүдийг үргэлжлүүлэн сайжруулж байна.
+            Төслийн явцын дунд үед би энэ постерыг танилцуулсан.
         </div>
     </div>
 </div>

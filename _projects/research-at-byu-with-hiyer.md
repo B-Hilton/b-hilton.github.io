@@ -59,13 +59,13 @@ I’m working with Dr. Munro’s group on thermophysical measurements of fuel-cl
 
 ## Research poster
 
-My poster for the HIYER semester presentation is in progress.
+This poster summarizes our interim work on the anisotropic thermal response of SiC/SiC composite cladding.
 
 <div class="row justify-content-sm-center">
     <div class="col-sm-8 mt-3 mt-md-0">
         {% include figure.liquid path="assets/img/past_projects/hiyer_poster_draft.webp" title="Current preliminary HIYER research poster draft" class="img-fluid rounded z-depth-1" %}
         <div class="caption">
-            Current preliminary poster draft; results and figures are still in progress.
+            I presented this poster when we were halfway through the project.
         </div>
     </div>
 </div>
